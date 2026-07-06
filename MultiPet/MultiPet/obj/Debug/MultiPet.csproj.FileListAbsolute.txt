@@ -1,0 +1,7 @@
+C:\Users\agust\Downloads\MultiPet\MultiPet\bin\Debug\MultiPet.exe.config
+C:\Users\agust\Downloads\MultiPet\MultiPet\bin\Debug\MultiPet.exe
+C:\Users\agust\Downloads\MultiPet\MultiPet\bin\Debug\MultiPet.pdb
+C:\Users\agust\Downloads\MultiPet\MultiPet\obj\Debug\MultiPet.csproj.AssemblyReference.cache
+C:\Users\agust\Downloads\MultiPet\MultiPet\obj\Debug\MultiPet.csproj.CoreCompileInputs.cache
+C:\Users\agust\Downloads\MultiPet\MultiPet\obj\Debug\MultiPet.exe
+C:\Users\agust\Downloads\MultiPet\MultiPet\obj\Debug\MultiPet.pdb
